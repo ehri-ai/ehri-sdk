@@ -60,6 +60,7 @@ Ehri secures the **input side** of an agent: prompt injection, invisible charact
 ## Tutorials
 
 1. [Your first check in five minutes (Python)](docs/tutorials/01-first-check-python.md)
+2. [Guard an MCP agent (TypeScript)](docs/tutorials/02-guard-an-mcp-agent.md)
 
 ## Links
 

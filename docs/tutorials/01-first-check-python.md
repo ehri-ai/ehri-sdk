@@ -107,6 +107,6 @@ If Ehri cannot be reached, the SDK **fails closed**: it returns a `block` with `
 
 - Register the real sources your agent reads: EHR, fax intake, payer portal, uploads, web search, tools. Each gets its own trust level and PHI setting.
 - Start in shadow mode, recording without blocking, and review decisions in the console for a week before you enforce.
-- Tutorial 2: guard an MCP agent, so every tool and tool result from an MCP server is checked (coming next).
+- [Tutorial 2: guard an MCP agent](02-guard-an-mcp-agent.md), so every tool and tool result from an MCP server is checked.
 
 Questions or problems: [open an issue](https://github.com/ehri-ai/ehri-sdk/issues). Security reports: see [SECURITY.md](../../SECURITY.md).
