@@ -1,10 +1,11 @@
-# Publishes the Python SDK to PyPI when a tag like python-v0.5.0 is pushed.
+# Publishes the Python SDK to PyPI when a GitHub release is published with a tag like python-v0.5.0 is pushed.
 # Uses PyPI trusted publishing: no API token is stored anywhere.
 name: Release Python
 on:
-  push: { tags: ["python-v*"] }
+  release: { types: [published] }
 jobs:
   publish:
+    if: startsWith(github.event.release.tag_name, 'python-v')
     runs-on: ubuntu-latest
     environment: pypi
     permissions: { id-token: write, contents: read }
