@@ -57,6 +57,10 @@ Ehri **fails closed**: if it cannot be reached, the SDK returns `block` with `de
 
 Ehri secures the **input side** of an agent: prompt injection, invisible characters, concealed markup, tool coercion, patient data from sources not cleared for it, MCP tool poisoning and tool changes. It does not judge what the model says afterward, it is not model or supply-chain security, and it makes no clinical decisions. It detects and blocks known patterns and reduces risk; use it alongside your other safeguards.
 
+## Tutorials
+
+1. [Your first check in five minutes (Python)](docs/tutorials/01-first-check-python.md)
+
 ## Links
 
 - Website and sandbox: [ehri.ai](https://www.ehri.ai)
