@@ -1,6 +1,6 @@
 /**
  * Ehri TypeScript SDK. A small client for the Ehri API, plus the MCP guard
- * (import from "ehri/mcp").
+ * (import from "@ehri-ai/sdk/mcp").
  *
  *   const ehri = new Ehri();   // reads EHRI_API_KEY
  *   const session = await ehri.startSession("prior-auth-agent");
@@ -118,7 +118,7 @@ export class Ehri {
     }
   }
 
-  /** Check one MCP message. See EhriMCPGuard in "ehri/mcp", which calls this for you. */
+  /** Check one MCP message. See EhriMCPGuard in "@ehri-ai/sdk/mcp", which calls this for you. */
   async mcpCheck(body: { session_id: string; kind: string; server: { identifier: string }; [k: string]: unknown }): Promise<McpCheck> {
     try {
       const r = await this.request<McpCheck & { server?: unknown }>("POST", "/mcp/check", body);

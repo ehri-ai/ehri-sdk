@@ -1,17 +1,17 @@
-# ehri (TypeScript)
+# @ehri-ai/sdk (TypeScript)
 
 Ehri™ is AI security for healthcare agents. It checks every input before your agent's model reads it, blocks or flags what should not get through, and keeps a tamper-evident record of each decision.
 
 This package is the TypeScript client for the Ehri API, with an **MCP guard** that wraps the official MCP client.
 
 ```bash
-npm install ehri
+npm install @ehri-ai/sdk
 ```
 
 ## Check an input
 
 ```ts
-import { Ehri } from "ehri";
+import { Ehri } from "@ehri-ai/sdk";
 
 const ehri = new Ehri();                                   // reads EHRI_API_KEY
 const { session_id } = await ehri.startSession("prior-auth-agent");
@@ -25,8 +25,8 @@ if (decision.decision === "block") throw new Error("Ehri blocked this input");
 
 ```ts
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
-import { Ehri } from "ehri";
-import { EhriMCPGuard } from "ehri/mcp";
+import { Ehri } from "@ehri-ai/sdk";
+import { EhriMCPGuard } from "@ehri-ai/sdk/mcp";
 
 const guard = new EhriMCPGuard(client, new Ehri(), { server: "mcp:epic-chart", agentId: "prior-auth-agent" });
 const { tools } = await guard.listTools();      // every tool definition checked and pinned
