@@ -37,7 +37,7 @@ const result = await guard.callTool({ name: "read_chart", arguments: { encounter
 - `mode: "shadow"` (default) records everything and changes nothing. `mode: "enforce"` drops tools that are not approved or are poisoned, replaces blocked results with a short error, and marks flagged text as untrusted.
 - `guard.wrapSampling(handler)` checks a server's requests to use your model.
 - Fails closed: if Ehri cannot be reached, enforce mode treats the message as blocked.
-- No runtime dependencies. Node 18 or later. Tested with `@modelcontextprotocol/sdk` 1.32.
+- No runtime dependencies. Node 18 or later. Tested with `@modelcontextprotocol/sdk` 1.32 and zod 4.
 
 ## Get a key
 

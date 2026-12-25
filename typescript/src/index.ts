@@ -14,7 +14,7 @@
  */
 
 export const DEFAULT_BASE_URL = "https://api.ehri.ai";
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 export type DecisionValue = "allow" | "flag" | "block";
 
