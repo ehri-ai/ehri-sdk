@@ -1,0 +1,18 @@
+# Publishes the Python SDK to PyPI when a tag like python-v0.5.0 is pushed.
+# Uses PyPI trusted publishing: no API token is stored anywhere.
+name: Release Python
+on:
+  push: { tags: ["python-v*"] }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions: { id-token: write, contents: read }
+    defaults: { run: { working-directory: python } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e ".[dev]" build && pytest -q && python -m build
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with: { packages-dir: python/dist }

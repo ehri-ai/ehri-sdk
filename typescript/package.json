@@ -1,0 +1,62 @@
+{
+  "name": "ehri",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for Ehri: AI security for healthcare agents. Includes the MCP guard.",
+  "keywords": [
+    "ai-security",
+    "prompt-injection",
+    "mcp",
+    "healthcare",
+    "ai-agents",
+    "llm",
+    "guardrails"
+  ],
+  "homepage": "https://www.ehri.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ehri-ai/ehri-sdk.git",
+    "directory": "typescript"
+  },
+  "bugs": {
+    "url": "https://github.com/ehri-ai/ehri-sdk/issues"
+  },
+  "license": "Apache-2.0",
+  "author": "Elevare Health AI Inc. (https://www.ehri.ai)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./mcp": {
+      "types": "./dist/mcp.d.ts",
+      "default": "./dist/mcp.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4",
+    "zod": "3.25.76"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

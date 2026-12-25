@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ehri"
+dynamic = ["version"]
+description = "Python SDK for Ehri: AI security for healthcare agents. Checks every input before the model reads it, with an MCP guard."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+keywords = ["ai-security", "prompt-injection", "mcp", "healthcare", "ai-agents", "llm", "guardrails"]
+authors = [{ name = "Elevare Health AI Inc." }]
+dependencies = ["httpx>=0.25,<1"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Healthcare Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Security",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://www.ehri.ai"
+Documentation = "https://github.com/ehri-ai/ehri-sdk#readme"
+Source = "https://github.com/ehri-ai/ehri-sdk"
+Issues = "https://github.com/ehri-ai/ehri-sdk/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-asyncio>=0.23"]
+
+[tool.hatch.version]
+path = "src/ehri/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ehri"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
