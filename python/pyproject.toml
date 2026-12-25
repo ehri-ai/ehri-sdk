@@ -7,7 +7,7 @@ name = "ehri"
 dynamic = ["version"]
 description = "Python SDK for Ehri: AI security for healthcare agents. Checks every input before the model reads it, with an MCP guard."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 keywords = ["ai-security", "prompt-injection", "mcp", "healthcare", "ai-agents", "llm", "guardrails"]

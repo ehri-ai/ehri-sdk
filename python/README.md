@@ -21,7 +21,7 @@ decision.raise_if_blocked()   # stop here if Ehri says block
 - Fails closed: if Ehri cannot be reached, `evaluate` returns a `block` decision
   (`decision.degraded is True`) rather than letting an unchecked input through.
 - Sync (`Ehri`) and async (`AsyncEhri`) clients with the same interface.
-- One dependency: `httpx`. Python 3.9+.
+- One dependency: `httpx`. Python 3.10+.
 
 ## MCP guard
 

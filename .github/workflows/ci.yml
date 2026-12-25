@@ -6,13 +6,14 @@ permissions: { contents: read }
 jobs:
   python:
     runs-on: ubuntu-latest
-    strategy: { matrix: { python: ["3.9", "3.12", "3.13"] } }
+    strategy: { fail-fast: false, matrix: { python: ["3.10", "3.12", "3.13"] } }
     defaults: { run: { working-directory: python } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "${{ matrix.python }}" }
-      - run: pip install -e ".[dev]" && pip install "mcp>=2.3" || pip install -e ".[dev]"
+      - run: pip install -e ".[dev]"
+      - run: pip install "mcp>=2.3" || echo "mcp not available on this Python; MCP guard tests that need it will skip"
       - run: pytest -q
   typescript:
     runs-on: ubuntu-latest

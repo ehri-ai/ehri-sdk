@@ -6,7 +6,7 @@ This repository holds the open-source client libraries:
 
 | Language | Package | Install |
 |---|---|---|
-| Python 3.9+ | [`ehri`](python/) on PyPI | `pip install ehri` |
+| Python 3.10+ | [`ehri`](python/) on PyPI | `pip install ehri` |
 | TypeScript / Node 18+ | [`ehri`](typescript/) on npm | `npm install ehri` |
 
 Both include an **MCP guard** that wraps the official MCP client, so every tool list, tool result, resource and prompt from an MCP server is checked before the model sees it.
