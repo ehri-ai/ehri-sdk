@@ -1,4 +1,4 @@
-# Publishes the Python SDK to PyPI when a GitHub release is published with a tag like python-v0.5.0 is pushed.
+# Publishes the Python SDK to PyPI when a GitHub release is published with a tag like python-v0.5.0.
 # Uses PyPI trusted publishing: no API token is stored anywhere.
 name: Release Python
 on:

@@ -1,4 +1,4 @@
-# Publishes the TypeScript SDK to npm when a GitHub release is published with a tag like ts-v0.1.0 is pushed.
+# Publishes the TypeScript SDK to npm when a GitHub release is published with a tag like ts-v0.1.0.
 # Uses npm trusted publishing (OIDC) with provenance. For the very first release,
 # before the package exists on npm, add an NPM_TOKEN repository secret; remove it afterward.
 name: Release TypeScript
