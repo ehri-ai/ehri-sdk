@@ -2,6 +2,10 @@
 
 **Ehri™ is AI security for healthcare agents.** It checks every input before your agent's model reads it (messages, documents, tool results and MCP content), detects and blocks hidden instructions and untrusted sources, and keeps a tamper-evident record of every decision that you can hand to a health system's security review.
 
+[![Ehri detecting and blocking a poisoned MCP tool, a hidden instruction in a tool result, and a tool changed after approval](docs/media/ehri-mcp-demo.gif)](https://ehri.ai/#demo)
+
+*Real console screens, synthetic data. [Watch the full 65-second demo](https://ehri.ai/#demo).*
+
 This repository holds the open-source client libraries:
 
 | Language | Package | Install |
